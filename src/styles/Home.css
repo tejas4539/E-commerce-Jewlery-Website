@@ -1,0 +1,8 @@
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+:root {
+  --color-beige-light: #FAF8F3;
+  --color-beige: #F5F1E8;
+  --color-gold: #D4AF37;
+}

@@ -1,0 +1,259 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Eternal Diamond Necklace",
+      "price": 2499,
+      "originalPrice": 2999,
+      "category": "necklaces",
+      "material": "diamond",
+      "rating": 4.8,
+      "reviews": 124,
+      "image": "https://images.unsplash.com/photo-1602752250055-5ebb552fc3ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBnb2xkJTIwbmVja2xhY2V8ZW58MXx8fHwxNzY1NDQ5ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "images": [
+        "https://images.unsplash.com/photo-1602752250055-5ebb552fc3ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBnb2xkJTIwbmVja2xhY2V8ZW58MXx8fHwxNzY1NDQ5ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080"
+      ],
+      "description": "A stunning diamond necklace crafted with precision and elegance. This timeless piece features hand-selected diamonds set in 18K white gold.",
+      "specifications": {
+        "material": "18K White Gold",
+        "weight": "12.5g",
+        "dimensions": "18 inches",
+        "gemstone": "2.5 carat diamonds",
+        "metal_purity": "750"
+      },
+      "isNew": true,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "name": "Classic Diamond Ring",
+      "price": 3200,
+      "category": "rings",
+      "material": "diamond",
+      "rating": 5.0,
+      "reviews": 89,
+      "image": "https://images.unsplash.com/photo-1629201688905-697730d24490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWFtb25kJTIwcmluZyUyMGpld2Vscnl8ZW58MXx8fHwxNzY1NDQxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "An exquisite engagement ring featuring a brilliant-cut diamond in a classic solitaire setting.",
+      "specifications": {
+        "material": "Platinum",
+        "weight": "5.2g",
+        "dimensions": "Size 7 (adjustable)",
+        "gemstone": "1.5 carat diamond",
+        "metal_purity": "950"
+      },
+      "sizes": ["5", "6", "7", "8", "9"],
+      "isNew": false,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "name": "Golden Chain Bracelet",
+      "price": 1850,
+      "category": "bracelets",
+      "material": "gold",
+      "rating": 4.6,
+      "reviews": 56,
+      "image": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYnJhY2VsZXR8ZW58MXx8fHwxNzY1NDQ0NDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A luxurious 22K gold bracelet with an intricate chain design, perfect for everyday elegance.",
+      "specifications": {
+        "material": "22K Yellow Gold",
+        "weight": "18.3g",
+        "dimensions": "7.5 inches",
+        "metal_purity": "916"
+      },
+      "isNew": true,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "4",
+      "name": "Pearl Drop Earrings",
+      "price": 899,
+      "originalPrice": 1200,
+      "category": "earrings",
+      "material": "pearl",
+      "rating": 4.9,
+      "reviews": 142,
+      "image": "https://images.unsplash.com/photo-1684439673104-f5d22791c71a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZWFycmluZ3N8ZW58MXx8fHwxNzY1MzQ2MzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Elegant pearl drop earrings with sterling silver posts. These timeless pieces add sophistication to any outfit.",
+      "specifications": {
+        "material": "Sterling Silver & Freshwater Pearls",
+        "weight": "4.8g",
+        "dimensions": "1.5 inches drop",
+        "gemstone": "AAA Grade Freshwater Pearls"
+      },
+      "isNew": false,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "name": "Sapphire Pendant Necklace",
+      "price": 1650,
+      "category": "necklaces",
+      "material": "gold",
+      "rating": 4.7,
+      "reviews": 78,
+      "image": "https://images.unsplash.com/photo-1765031069580-1ee9543c288f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBqZXdlbHJ5JTIwZGlzcGxheXxlbnwxfHx8fDE3NjUzMzIxNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A beautiful sapphire pendant necklace set in 14K yellow gold, perfect for special occasions.",
+      "specifications": {
+        "material": "14K Yellow Gold",
+        "weight": "8.2g",
+        "dimensions": "16 inches",
+        "gemstone": "1.2 carat sapphire",
+        "metal_purity": "585"
+      },
+      "isNew": true,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "name": "Vintage Rose Gold Ring",
+      "price": 2100,
+      "category": "rings",
+      "material": "gold",
+      "rating": 4.8,
+      "reviews": 92,
+      "image": "https://images.unsplash.com/photo-1629201688905-697730d24490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWFtb25kJTIwcmluZyUyMGpld2Vscnl8ZW58MXx8fHwxNzY1NDQxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A vintage-inspired rose gold ring with intricate detailing and small accent diamonds.",
+      "specifications": {
+        "material": "18K Rose Gold",
+        "weight": "6.5g",
+        "dimensions": "Size 6 (adjustable)",
+        "gemstone": "0.5 carat diamonds",
+        "metal_purity": "750"
+      },
+      "sizes": ["5", "6", "7", "8", "9"],
+      "isNew": false,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "name": "Tennis Bracelet",
+      "price": 4200,
+      "category": "bracelets",
+      "material": "diamond",
+      "rating": 5.0,
+      "reviews": 156,
+      "image": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYnJhY2VsZXR8ZW58MXx8fHwxNzY1NDQ0NDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A stunning diamond tennis bracelet featuring perfectly matched round brilliant diamonds.",
+      "specifications": {
+        "material": "Platinum",
+        "weight": "15.8g",
+        "dimensions": "7 inches",
+        "gemstone": "5 carat total weight diamonds",
+        "metal_purity": "950"
+      },
+      "isNew": false,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "8",
+      "name": "Hoop Earrings",
+      "price": 750,
+      "category": "earrings",
+      "material": "gold",
+      "rating": 4.5,
+      "reviews": 203,
+      "image": "https://images.unsplash.com/photo-1684439673104-f5d22791c71a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZWFycmluZ3N8ZW58MXx8fHwxNzY1MzQ2MzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Classic 14K gold hoop earrings with a polished finish, perfect for everyday wear.",
+      "specifications": {
+        "material": "14K Yellow Gold",
+        "weight": "3.2g",
+        "dimensions": "1 inch diameter",
+        "metal_purity": "585"
+      },
+      "isNew": true,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "9",
+      "name": "Emerald Cut Ring",
+      "price": 5800,
+      "category": "rings",
+      "material": "diamond",
+      "rating": 4.9,
+      "reviews": 67,
+      "image": "https://images.unsplash.com/photo-1629201688905-697730d24490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWFtb25kJTIwcmluZyUyMGpld2Vscnl8ZW58MXx8fHwxNzY1NDQxMTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A magnificent emerald cut diamond ring with a platinum band and side accent stones.",
+      "specifications": {
+        "material": "Platinum",
+        "weight": "7.8g",
+        "dimensions": "Size 7 (adjustable)",
+        "gemstone": "3 carat emerald cut diamond",
+        "metal_purity": "950"
+      },
+      "sizes": ["5", "6", "7", "8", "9"],
+      "isNew": true,
+      "isBestSeller": true,
+      "inStock": true
+    },
+    {
+      "id": "10",
+      "name": "Pearl Choker Necklace",
+      "price": 1450,
+      "category": "necklaces",
+      "material": "pearl",
+      "rating": 4.7,
+      "reviews": 88,
+      "image": "https://images.unsplash.com/photo-1704957205218-d436eac4c607?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWFybCUyMGpld2Vscnl8ZW58MXx8fHwxNzY1NDQ0NDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "An elegant pearl choker necklace with hand-selected AAA grade pearls and a gold clasp.",
+      "specifications": {
+        "material": "14K Gold Clasp & Freshwater Pearls",
+        "weight": "22.5g",
+        "dimensions": "14 inches",
+        "gemstone": "AAA Grade Freshwater Pearls"
+      },
+      "isNew": false,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "11",
+      "name": "Silver Cuff Bracelet",
+      "price": 680,
+      "category": "bracelets",
+      "material": "silver",
+      "rating": 4.4,
+      "reviews": 112,
+      "image": "https://images.unsplash.com/photo-1611107683227-e9060eccd846?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYnJhY2VsZXR8ZW58MXx8fHwxNzY1NDQ0NDk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A contemporary sterling silver cuff bracelet with geometric patterns.",
+      "specifications": {
+        "material": "Sterling Silver",
+        "weight": "28.5g",
+        "dimensions": "Adjustable",
+        "metal_purity": "925"
+      },
+      "isNew": true,
+      "isBestSeller": false,
+      "inStock": true
+    },
+    {
+      "id": "12",
+      "name": "Diamond Stud Earrings",
+      "price": 2200,
+      "category": "earrings",
+      "material": "diamond",
+      "rating": 5.0,
+      "reviews": 276,
+      "image": "https://images.unsplash.com/photo-1684439673104-f5d22791c71a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZWFycmluZ3N8ZW58MXx8fHwxNzY1MzQ2MzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Timeless diamond stud earrings with 14K white gold posts, perfect for any occasion.",
+      "specifications": {
+        "material": "14K White Gold",
+        "weight": "1.8g",
+        "dimensions": "6mm",
+        "gemstone": "1 carat total weight diamonds",
+        "metal_purity": "585"
+      },
+      "isNew": false,
+      "isBestSeller": true,
+      "inStock": true
+    }
+  ]
+}
